@@ -2,7 +2,7 @@
  "telegram_offset": 796438361,
  "pages": {
   "https://sculpstore.com/product/brand.html?cate_no=804&sort_method=5": {
-   "fails": 1,
+   "fails": 2,
    "seen": [
     "31817",
     "31818",
@@ -65,6 +65,25 @@
   "https://eomisae.co.kr/os": {
    "fails": 0,
    "seen": [
+    "https://eomisae.co.kr/os/214500865",
+    "https://eomisae.co.kr/os/214498699",
+    "https://eomisae.co.kr/os/214496359",
+    "https://eomisae.co.kr/os/214497071",
+    "https://eomisae.co.kr/os/214494825",
+    "https://eomisae.co.kr/os/214492827",
+    "https://eomisae.co.kr/os/214491976",
+    "https://eomisae.co.kr/os/214488303",
+    "https://eomisae.co.kr/os/214484230",
+    "https://eomisae.co.kr/os/214481730",
+    "https://eomisae.co.kr/os/214479880",
+    "https://eomisae.co.kr/os/214479118",
+    "https://eomisae.co.kr/os/214477652",
+    "https://eomisae.co.kr/os/214477576",
+    "https://eomisae.co.kr/os/214473967",
+    "https://eomisae.co.kr/os/214468709",
+    "https://eomisae.co.kr/os/214468151",
+    "https://eomisae.co.kr/os/214462815",
+    "https://eomisae.co.kr/os/214462716",
     "https://eomisae.co.kr/os/214433204",
     "https://eomisae.co.kr/os/214432337",
     "https://eomisae.co.kr/os/214430372",
