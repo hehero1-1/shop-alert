@@ -2,7 +2,7 @@
  "telegram_offset": 796438361,
  "pages": {
   "https://sculpstore.com/product/brand.html?cate_no=804&sort_method=5": {
-   "fails": 77,
+   "fails": 78,
    "seen": [
     "31817",
     "31818",
@@ -65,6 +65,24 @@
   "https://eomisae.co.kr/os": {
    "fails": 0,
    "seen": [
+    "https://eomisae.co.kr/os/218287786",
+    "https://eomisae.co.kr/os/218283739",
+    "https://eomisae.co.kr/os/218285288",
+    "https://eomisae.co.kr/os/218284209",
+    "https://eomisae.co.kr/os/218284493",
+    "https://eomisae.co.kr/os/218282020",
+    "https://eomisae.co.kr/os/218273660",
+    "https://eomisae.co.kr/os/218274482",
+    "https://eomisae.co.kr/os/218273763",
+    "https://eomisae.co.kr/os/218271964",
+    "https://eomisae.co.kr/os/218270813",
+    "https://eomisae.co.kr/os/218262191",
+    "https://eomisae.co.kr/os/218260904",
+    "https://eomisae.co.kr/os/218260025",
+    "https://eomisae.co.kr/os/218247301",
+    "https://eomisae.co.kr/os/218253397",
+    "https://eomisae.co.kr/os/218250170",
+    "https://eomisae.co.kr/os/218239570",
     "https://eomisae.co.kr/os/218240002",
     "https://eomisae.co.kr/os/218239428",
     "https://eomisae.co.kr/os/218232782",
@@ -2046,25 +2064,7 @@
     "https://eomisae.co.kr/os/211994009",
     "https://eomisae.co.kr/os/211990284",
     "https://eomisae.co.kr/os/211988735",
-    "https://eomisae.co.kr/os/211982333",
-    "https://eomisae.co.kr/os/211975584",
-    "https://eomisae.co.kr/os/211979033",
-    "https://eomisae.co.kr/os/211973505",
-    "https://eomisae.co.kr/os/211971115",
-    "https://eomisae.co.kr/os/211969217",
-    "https://eomisae.co.kr/os/211973523",
-    "https://eomisae.co.kr/os/211968202",
-    "https://eomisae.co.kr/os/211963706",
-    "https://eomisae.co.kr/os/211966541",
-    "https://eomisae.co.kr/os/211962942",
-    "https://eomisae.co.kr/os/211962359",
-    "https://eomisae.co.kr/os/211961675",
-    "https://eomisae.co.kr/os/211965238",
-    "https://eomisae.co.kr/os/211965856",
-    "https://eomisae.co.kr/os/211961190",
-    "https://eomisae.co.kr/os/211956081",
-    "https://eomisae.co.kr/os/211956035",
-    "https://eomisae.co.kr/os/211955955"
+    "https://eomisae.co.kr/os/211982333"
    ]
   }
  },
