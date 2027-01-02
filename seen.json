@@ -68,6 +68,12 @@
   "https://eomisae.co.kr/os": {
    "fails": 0,
    "seen": [
+    "https://eomisae.co.kr/os/218627504",
+    "https://eomisae.co.kr/os/218628516",
+    "https://eomisae.co.kr/os/218625900",
+    "https://eomisae.co.kr/os/218623044",
+    "https://eomisae.co.kr/os/218616359",
+    "https://eomisae.co.kr/os/218612189",
     "https://eomisae.co.kr/os/218606560",
     "https://eomisae.co.kr/os/218601577",
     "https://eomisae.co.kr/os/218601015",
@@ -2061,13 +2067,7 @@
     "https://eomisae.co.kr/os/212301741",
     "https://eomisae.co.kr/os/212297361",
     "https://eomisae.co.kr/os/212291176",
-    "https://eomisae.co.kr/os/212287867",
-    "https://eomisae.co.kr/os/212286132",
-    "https://eomisae.co.kr/os/212281918",
-    "https://eomisae.co.kr/os/212283959",
-    "https://eomisae.co.kr/os/212275019",
-    "https://eomisae.co.kr/os/212271821",
-    "https://eomisae.co.kr/os/212264907"
+    "https://eomisae.co.kr/os/212287867"
    ]
   }
  },
